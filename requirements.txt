@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+
+# Performance optimization
+numba>=0.57
+
+# Quasi-random sequences
+sobol-seq>=0.2
+
+# Reference implementations
+py_vollib>=1.0
+
+# Visualization
+matplotlib>=3.7
+
+# Testing
+pytest>=7.0
+pytest-cov>=4.0
+
+# Optional: Automatic differentiation
+# jax>=0.4
